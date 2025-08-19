@@ -1,0 +1,4 @@
+repository "CardProject@tj_yuk11kaze@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"

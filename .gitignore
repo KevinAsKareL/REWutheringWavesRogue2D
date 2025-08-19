@@ -12,6 +12,10 @@
 [Uu]ser[Ss]ettings/
 *.log
 
+# 屏蔽大文件
+Neon-Green.asset
+Neon-Red.asset
+
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
 *.blend1
 *.blend1.meta
